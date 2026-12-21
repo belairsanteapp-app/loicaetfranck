@@ -1,0 +1,18 @@
+# pack-refs with: peeled fully-peeled sorted 
+9120ca615beea143ee740f1b63cb8f019df025b1 refs/agents/04536d37-bfb7-4d79-bdfc-889b398c3db5/checkpoints/turn/0
+729b93ec41936f56080af0d2385bfab3d665ca60 refs/agents/04536d37-bfb7-4d79-bdfc-889b398c3db5/checkpoints/turn/1
+a7a1a4acbaaf5eb7c2c0ac8d1da7fb5f35b408e8 refs/agents/04536d37-bfb7-4d79-bdfc-889b398c3db5/checkpoints/turn/2
+6de18706b65f74279d7d36ad497f20c358059f54 refs/agents/04536d37-bfb7-4d79-bdfc-889b398c3db5/checkpoints/turn/3
+53a8b37c3b9efc2f664d92365ed1bb36e0aa0d8b refs/agents/04536d37-bfb7-4d79-bdfc-889b398c3db5/checkpoints/turn/4
+d702a834c82e5aa06adab329c80e7ccd03a65281 refs/agents/1aeaccfb-4954-4817-b0a5-995705e4d50a/checkpoints/turn/0
+86536419ec12dfae31f13b9207463fd56fcf8f40 refs/agents/1aeaccfb-4954-4817-b0a5-995705e4d50a/checkpoints/turn/1
+09bab93baec68c405f6475fa2e5980d53db7e57b refs/agents/6455d0bd-890e-4bfd-8992-a7e064149e8f/checkpoints/turn/0
+f23d45d2dce4459526d489e840c9774a37d5af2d refs/agents/bbb1f31b-c857-4cac-9439-657767d74753/checkpoints/turn/0
+6310a5b0b24a91cfeac38b1be6fb71d908125997 refs/agents/bbb1f31b-c857-4cac-9439-657767d74753/checkpoints/turn/1
+84dfbed1404f8c7463454831a4a80ea29800db6e refs/agents/e425fc68-1b0e-4999-b21a-9d91ded2b5e7/checkpoints/turn/0
+76b82284a3e82fd2b97d5fec2546ba25e0381c18 refs/agents/e425fc68-1b0e-4999-b21a-9d91ded2b5e7/checkpoints/turn/1
+bc35dcde1228252243e6c11413b8e62b1e340de2 refs/agents/ea02acfe-5db6-4a07-b156-bc488938ef61/checkpoints/turn/0
+9616980bf3ac75d9c363942fc837dccb4ab3fc5c refs/agents/ea02acfe-5db6-4a07-b156-bc488938ef61/checkpoints/turn/1
+feb770226a4e7b831ab1ae6ff9cf2f75217dbe2e refs/agents/f3b8dd04-9065-4922-ad66-2f5293d66051/checkpoints/turn/0
+4df3fed2bf30380d72cd038993b8a9669c76a07a refs/heads/main
+d4bd79367aaa911d516e4fa4d764eab16782de6b refs/remotes/origin/main

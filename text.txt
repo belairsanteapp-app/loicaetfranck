@@ -1,0 +1,6 @@
+la connexion numero whatsapp ne marche pas alors que ça marchait
+
+
+ERREUR Le service WhatsApp Vercel n’est pas actif. e daemon WhatsApp Vercel n’est pas actif.?  daemon Vercel doit être actif pour générer le QR et envoyer les messages. Vérifiez le déploiement du service WhatsApp.   ET ILEST IMPOSSIBLE DE GENERER LE QR CODE;
+
+RESOUD LE PROBLEME DEFINITIVEMENT? PUIS DEPLOIE

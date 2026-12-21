@@ -1,0 +1,52 @@
+# Dépendances
+node_modules
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Env
+.env
+.env*.local
+.env.production.local
+
+# Baileys
+baileys_auth/
+.baileys/
+
+# Prisma
+prisma/*.db
+prisma/migrations/**/migration_lock.toml.bak
+
+# Uploadthing
+.uploadthing/
+
+# Tests
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TS
+*.tsbuildinfo
+next-env.d.ts
