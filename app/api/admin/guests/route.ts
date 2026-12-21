@@ -4,7 +4,7 @@ import { audit } from "@/lib/audit";
 import { getSession } from "@/lib/auth/session";
 import { GuestAdminService } from "@/services/GuestAdminService";
 import { getWedding } from "@/services/WeddingService";
-import { cameroonPhoneSchema } from "@/validations/cameroon-phone.schema";
+import { internationalPhoneSchema } from "@/validations/cameroon-phone.schema";
 
 export const dynamic = "force-dynamic";
 
@@ -15,7 +15,7 @@ const guestSchema = z.object({
     .min(2, "Le nom affiché doit contenir au moins 2 caractères")
     .max(60, "Le nom affiché est trop long"),
   lastName: z.string().trim().max(60, "Le nom est trop long").default(""),
-  phone: cameroonPhoneSchema,
+  phone: internationalPhoneSchema,
 });
 
 export async function POST(req: Request) {

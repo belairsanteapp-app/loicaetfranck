@@ -1,5 +1,22 @@
 import { z } from "zod";
 
+export const internationalPhoneSchema = z
+  .string()
+  .trim()
+  .nullable()
+  .optional()
+  .transform((value) => value?.replace(/[\s().-]/g, "") || null)
+  .refine(
+    (value) =>
+      value === null ||
+      /^\+[1-9]\d{7,14}$/.test(value) ||
+      /^6\d{8}$/.test(value),
+    "Saisissez un numéro international valide avec son indicatif."
+  )
+  .transform((value) =>
+    value ? (value.startsWith("+") ? value : `+237${value}`) : null
+  );
+
 export const cameroonPhoneSchema = z
   .string()
   .trim()

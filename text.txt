@@ -4,3 +4,16 @@ la connexion numero whatsapp ne marche pas alors que ça marchait
 ERREUR Le service WhatsApp Vercel n’est pas actif. e daemon WhatsApp Vercel n’est pas actif.?  daemon Vercel doit être actif pour générer le QR et envoyer les messages. Vérifiez le déploiement du service WhatsApp.   ET ILEST IMPOSSIBLE DE GENERER LE QR CODE;
 
 RESOUD LE PROBLEME DEFINITIVEMENT? PUIS DEPLOIE
+
+
+actuellement seul les numéro camerounais sont accepté.
+
+mais je voudrais qu'on accepte les numéro etranger.
+je veux que tu ajoute un selecteur de pays et d'indicatif. tous les pays de l'union europeen et tous les pays d'afrique francophone, par ordre alphabetique sans utiliser de plugin externe.
+D:\Projects\loicaetfranck\components\admin\ConfirmAttendanceDialog.tsx
+D:\Projects\loicaetfranck\components\admin\GuestFormDialog.tsx
+D:\Projects\loicaetfranck\components\admin\GuestPhoneDialog.tsx
+D:\Projects\loicaetfranck\components\rsvp\RsvpForm.tsx
+
+
+vas droit au but sans consommer trop de token

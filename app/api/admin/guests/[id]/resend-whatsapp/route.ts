@@ -6,13 +6,13 @@ import { getWedding, getSetting } from "@/services/WeddingService";
 import { getSession } from "@/lib/auth/session";
 import { audit } from "@/lib/audit";
 import { WhatsAppService } from "@/services/WhatsAppService";
-import { cameroonPhoneSchema } from "@/validations/cameroon-phone.schema";
+import { internationalPhoneSchema } from "@/validations/cameroon-phone.schema";
 import { z } from "zod";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-const schema = z.object({ phone: cameroonPhoneSchema });
+const schema = z.object({ phone: internationalPhoneSchema });
 
 export async function POST(
   req: Request,

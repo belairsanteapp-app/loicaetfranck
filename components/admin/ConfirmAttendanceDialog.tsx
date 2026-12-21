@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { Loader2 } from "lucide-react";
+import { CountryPhoneInput } from "@/components/ui/CountryPhoneInput";
 
 interface Guest {
   id: string;
@@ -16,15 +17,14 @@ interface Props {
   onSaved: (whatsappSent: boolean | null) => void;
 }
 
-function toLocalPhone(phone: string | null) {
-  const digits = phone?.replace(/\D/g, "") ?? "";
-  return digits.startsWith("237") ? digits.slice(3) : digits;
-}
-
 export function ConfirmAttendanceDialog({ guest, onClose, onSaved }: Props) {
-  const [phone, setPhone] = useState(toLocalPhone(guest?.phone ?? null));
+  const [phone, setPhone] = useState(guest?.phone ?? "");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    setPhone(guest?.phone ?? "");
+  }, [guest?.id, guest?.phone]);
 
   if (!guest) return null;
   const selectedGuest = guest;
@@ -71,17 +71,16 @@ export function ConfirmAttendanceDialog({ guest, onClose, onSaved }: Props) {
             >
               Téléphone WhatsApp (facultatif)
             </label>
-            <input
+            <CountryPhoneInput
+              key={guest.id}
               id="confirm-guest-phone"
-              type="tel"
               value={phone}
-              onChange={(event) => setPhone(event.target.value)}
-              placeholder="6XX XXX XXX"
+              onChange={setPhone}
               className={inputClass}
             />
             <p className="mt-1 text-xs text-slate-500">
-              9 chiffres sans indicatif (+237 sera ajouté automatiquement). Le QR
-              sera envoyé sur WhatsApp si un numéro est renseigné.
+              Sélectionnez le pays puis saisissez le numéro national. Le QR sera
+              envoyé sur WhatsApp si un numéro est renseigné.
             </p>
           </div>
           {error && <p className="mt-4 text-xs text-red-600">{error}</p>}

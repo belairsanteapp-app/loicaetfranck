@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import { AlertCircle, CheckCircle2, Loader2, Search } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { CountryPhoneInput } from "@/components/ui/CountryPhoneInput";
 import { cn } from "@/lib/utils";
 
 interface GuestOption {
@@ -228,18 +229,14 @@ export function RsvpForm() {
           >
             Téléphone WhatsApp <span className="normal-case">(facultatif)</span>
           </label>
-          <input
+          <CountryPhoneInput
             id="phone"
-            name="phone"
-            type="tel"
-            autoComplete="tel"
             value={phone}
-            onChange={(event) => setPhone(event.target.value)}
-            placeholder="6XX XXX XXX"
+            onChange={setPhone}
             className={inputClass}
           />
           <span className="text-xs text-royal-800/50">
-            9 chiffres sans indicatif (+237 sera ajouté automatiquement) pour recevoir votre QR code par WhatsApp.
+            Sélectionnez le pays puis saisissez le numéro national pour recevoir votre QR code par WhatsApp.
           </span>
         </div>
       )}

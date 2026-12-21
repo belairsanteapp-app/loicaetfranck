@@ -7,13 +7,13 @@ import { QRCodeService } from "@/services/QRCodeService";
 import { GuestAdminService } from "@/services/GuestAdminService";
 import { getSetting, getWedding } from "@/services/WeddingService";
 import { WhatsAppService } from "@/services/WhatsAppService";
-import { cameroonPhoneSchema } from "@/validations/cameroon-phone.schema";
+import { internationalPhoneSchema } from "@/validations/cameroon-phone.schema";
 import { z } from "zod";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-const schema = z.object({ phone: cameroonPhoneSchema });
+const schema = z.object({ phone: internationalPhoneSchema });
 
 export async function POST(
   req: Request,

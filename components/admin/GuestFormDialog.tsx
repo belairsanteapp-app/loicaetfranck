@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { Loader2 } from "lucide-react";
+import { CountryPhoneInput } from "@/components/ui/CountryPhoneInput";
 
 interface Props {
   open: boolean;
@@ -12,6 +13,11 @@ interface Props {
 export function GuestFormDialog({ open, onClose, onSaved }: Props) {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [phone, setPhone] = useState("");
+
+  useEffect(() => {
+    if (open) setPhone("");
+  }, [open]);
 
   if (!open) return null;
 
@@ -28,7 +34,7 @@ export function GuestFormDialog({ open, onClose, onSaved }: Props) {
         body: JSON.stringify({
           firstName: String(formData.get("firstName") ?? ""),
           lastName: String(formData.get("lastName") ?? ""),
-          phone: String(formData.get("phone") ?? "") || null,
+          phone: phone || null,
         }),
       });
       const data = await res.json();
@@ -80,17 +86,17 @@ export function GuestFormDialog({ open, onClose, onSaved }: Props) {
             </div>
             <div>
               <label htmlFor="guest-phone" className="text-xs text-slate-500 uppercase tracking-wide">
-                Numéro WhatsApp camerounais (facultatif)
+                Numéro WhatsApp (facultatif)
               </label>
-              <input
+              <CountryPhoneInput
+                key={open ? "open" : "closed"}
                 id="guest-phone"
-                name="phone"
-                type="tel"
-                placeholder="6XX XXX XXX"
+                value={phone}
+                onChange={setPhone}
                 className={inputClass}
               />
               <p className="mt-1 text-xs text-slate-500">
-                9 chiffres sans indicatif (+237 sera ajouté automatiquement).
+                Sélectionnez le pays puis saisissez le numéro national.
               </p>
             </div>
           </div>
